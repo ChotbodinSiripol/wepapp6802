@@ -1,0 +1,24 @@
+#box {
+    width: 300px;
+    height: 100px;
+    background: orange;
+    margin-bottom: 10px;
+}
+
+#box:fullscreen {
+    width: 100%;
+    height: 100%;
+    background: red;
+}
+
+#box:-webkit-full-screen {
+    width: 100%;
+    height: 100%;
+    background: red;
+}
+
+#box:-ms-fullscreen {
+    width: 100%;
+    height: 100%;
+    background: red;
+}

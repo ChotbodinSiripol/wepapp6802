@@ -1,0 +1,14 @@
+form {
+    border: 2px solid #ccc;
+    padding: 20px;
+    width: 300px;
+}
+
+form:focus-within {
+    border: 2px solid goldenrod;
+}
+
+label {
+    display: inline-block;
+    width: 80px;
+}

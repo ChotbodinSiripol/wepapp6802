@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    padding: 20px;
+}
+
+.panel {
+    background: #fff;
+    border: 1px solid #cfcfcf;
+    border-radius: 4px;
+    padding: 12px 14px;
+    max-width: 100%;
+}
+
+.img-container {
+    position: relative;
+    display: inline-block;
+}
+
+.img-container img {
+    width: 300px;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+}
+
+.overlay {
+    position: absolute;
+    bottom: 130px;
+    left: 0;
+    right: 0;
+    background: rgba(106, 105, 105, 0.599); 
+    color: white;
+    font-size: 22px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 0 0 4px 4px;
+    backdrop-filter: blur(1px);
+}
+ 

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fullscreen Demo</title>
+    <link rel="stylesheet" href="ex7styles.css">
+</head>
+<body>
+    <p>Click the button below to enter the element into fullscreen mode.</p>
+    <div id="box"></div>
+    <button onclick="goFull()">Go Fullscreen</button>
+
+    <script>
+        function goFull() {
+            let elem = document.getElementById("box");
+            if (elem.requestFullscreen) {
+                elem.requestFullscreen();
+            } else if (elem.webkitRequestFullscreen) {
+                elem.webkitRequestFullscreen();
+            } else if (elem.msRequestFullscreen) {
+                elem.msRequestFullscreen();
+            }
+        }
+    </script>
+</body>
+</html>

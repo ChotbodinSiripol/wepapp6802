@@ -1,0 +1,21 @@
+.scroll-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+    padding: 10px;
+    border: 2px solid #ccc;
+    width: 830px;
+    height: 200px;
+    flex-direction: row; 
+    overflow-y: auto;         
+    scroll-snap-type: y mandatory;
+}
+
+.scroll-container img {
+    flex: 0 0 auto;
+    width: 150px;
+    height: 290px;
+    object-fit: cover;
+    scroll-snap-align: start;
+    border-radius: 15px;
+}

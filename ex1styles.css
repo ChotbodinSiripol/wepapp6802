@@ -1,0 +1,68 @@
+:root{
+  --primary:#4caf50;
+  --border:#5b5b5b;
+}
+
+body{ font-family: system-ui, Arial, sans-serif; }
+
+.card{
+  border:2px solid #5b5b5b;
+  padding:16px;
+  max-width:100%;
+  background:#fff;
+  border-radius:8px;
+}
+
+.cb{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin:8px 15px 0 0;
+  cursor:pointer;
+}
+
+.cb-input{
+  position:absolute;
+  opacity:0;
+  width:1px;
+  height:1px;
+  pointer-events:none;
+}
+
+.cb-box{
+  width:20px;
+  height:20px;
+  border:2px solid var(--border);
+  border-radius:6px;
+  display:inline-block;
+  position:relative;
+  transition: border-color .2s ease, background-color .2s ease;
+}
+
+.cb-box::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  margin:auto;
+  width:6px;
+  height:12px;
+  border:solid #fff;
+  border-width:0 2px 2px 0;
+  transform: rotate(45deg) scale(.5);
+  opacity:0;
+  transition: transform .22s ease, opacity .22s ease;
+}
+
+.cb-input:checked + .cb-box{
+  background:var(--primary);
+  border-color:var(--primary);
+}
+
+.cb-input:checked + .cb-box::after{
+  opacity:1;
+  transform: rotate(45deg) scale(1);
+}
+
+.cb-label{
+  user-select:none;
+}

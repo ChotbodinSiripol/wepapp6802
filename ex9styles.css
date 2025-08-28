@@ -1,0 +1,18 @@
+.cases {
+  padding: 20px;
+}
+
+.cases span {
+  margin-right: 20px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+  
+}
+
+.cases:hover span {
+  opacity: 0.3;
+}
+
+.cases span:hover {
+  opacity: 1;
+}
